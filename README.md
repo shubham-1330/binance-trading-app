@@ -257,7 +257,7 @@ For issues and questions, please create an issue in the repository.
 
 ## Authors
 
-- Your Name - Initial work
+- Your Name - Shubham
 
 ---
 
